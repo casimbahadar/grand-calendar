@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-02T16:12:28.127Z",
- "flagged": 8,
- "newFlagsAt": "2026-12-02T16:12:28.127Z",
+ "checkedAt": "2026-12-30T22:09:36.436Z",
+ "flagged": 12,
+ "newFlagsAt": "2026-12-30T22:09:36.436Z",
  "results": {
   "kw-gymnastics": {
    "status": "missing",
@@ -14,14 +14,10 @@
     "3-7 years",
     "7-15yrs"
    ],
-   "added": [
-    "3-7 years"
-   ],
-   "removed": [
-    "4-7 years"
-   ],
+   "added": [],
+   "removed": [],
    "url": "https://kwgymnastics.ca/classes-and-passes/classes/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": "2026-12-02T16:12:28.127Z"
   },
   "dynamo-gymnastics": {
@@ -41,7 +37,7 @@
    "added": [],
    "removed": [],
    "url": "https://dynamogymnastics.ca/recreational-2/recreational/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "woolwich-gymnastics": {
@@ -59,7 +55,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.woolwichgymnastics.ca/programs",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "revolution-gymnastics": {
@@ -84,7 +80,7 @@
    "added": [],
    "removed": [],
    "url": "https://revolutiongym.uplifterinc.com/registration/fall-recreational/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": "2026-12-02T16:12:28.127Z",
    "error": "HTTP 403"
   },
@@ -96,7 +92,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.shinegymnastics.ca/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "kitchener-swim": {
@@ -123,14 +119,14 @@
    "added": [],
    "removed": [],
    "url": "https://www.kitchener.ca/pools-and-swimming/swimming-lessons-and-programs/swimming-lessons/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "waterloo-swim": {
    "status": "manual",
    "reason": "Checked through the City of Waterloo guide each season.",
    "url": "https://www.waterloo.ca/activewaterloo",
-   "fetchedAt": "2026-12-02T16:12:28.127Z"
+   "fetchedAt": "2026-12-30T22:09:36.436Z"
   },
   "cambridge-swim": {
    "status": "changed",
@@ -141,12 +137,10 @@
     "aged 10-13",
     "aged 18"
    ],
-   "added": [
-    "aged 18"
-   ],
+   "added": [],
    "removed": [],
    "url": "https://www.cambridge.ca/recreation-culture/pools-aquatics/swim-schedules-lessons/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": "2026-12-02T16:12:28.127Z"
   },
   "stratford-swim": {
@@ -164,7 +158,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.stratford.ca/play-here/recreation-programs/aquatics/lessons/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "ymca-three-rivers-swim": {
@@ -177,7 +171,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.ymcathreerivers.ca/health-and-wellness-childrens-aquatic-programs",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "british-swim-school-kw": {
@@ -191,30 +185,37 @@
    "added": [],
    "removed": [],
    "url": "https://britishswimschool.com/kitchener-waterloo/programs/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "laurier-academy-music": {
-   "status": "ok",
+   "status": "changed",
    "missing": [],
-   "hash": "9a34cd6748720c5f",
+   "hash": "7f57ae720c6fc48d",
    "phrases": [
     "3-year-old",
     "4-year-old",
     "5-and 6-year-old",
-    "ages 0-3"
+    "ages 0-2",
+    "ages 0-3",
+    "ages 3-4",
+    "ages: 0-4"
    ],
-   "added": [],
+   "added": [
+    "ages 0-2",
+    "ages 3-4",
+    "ages: 0-4"
+   ],
    "removed": [],
    "url": "https://wlu.ca/academics/faculties/faculty-of-music/laurier-academy-of-music-and-arts/group-programs-and-camps/early-childhood-music.html",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
-   "flaggedAt": null
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
+   "flaggedAt": "2026-12-30T22:09:36.436Z"
   },
   "long-mcquade-waterloo": {
    "status": "manual",
    "reason": "Ages come from a PDF flyer the checker can't read.",
    "url": "https://www.long-mcquade.com/images/lessons/locations/37/Waterloo%20Piano%20Party,%205.5x8.5.pdf",
-   "fetchedAt": "2026-12-02T16:12:28.127Z"
+   "fetchedAt": "2026-12-30T22:09:36.436Z"
   },
   "pro-music-school": {
    "status": "ok",
@@ -226,7 +227,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.promusic.ca/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "kitchener-academy-music": {
@@ -237,7 +238,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.kitcheneracademyofmusic.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "lets-dance": {
@@ -253,7 +254,7 @@
    "added": [],
    "removed": [],
    "url": "https://letsdanceltd.ca/dance-classes/for-toddlers/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "move-with-grace": {
@@ -267,7 +268,7 @@
    "added": [],
    "removed": [],
    "url": "https://movewithgrace.ca/dance-programs-and-classes/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "element-dance-arts": {
@@ -284,12 +285,9 @@
     "ages 2.5-18 yrs"
    ],
    "added": [],
-   "removed": [
-    "3 year olds",
-    "4&5 year olds"
-   ],
+   "removed": [],
    "url": "https://elementdancearts.com/kinder-dance/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": "2026-12-02T16:12:28.127Z"
   },
   "five-rings-tkd": {
@@ -308,7 +306,7 @@
    "added": [],
    "removed": [],
    "url": "https://5rings.ca/tiny-tigers/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": "2026-12-02T16:12:28.127Z",
    "error": "HTTP 403"
   },
@@ -325,7 +323,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.volpemartialarts.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "black-belt-world-kitchener": {
@@ -341,22 +339,21 @@
    "added": [],
    "removed": [],
    "url": "https://blackbeltworld.ca/locations/kitchener/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "karate-olympic-centre": {
    "status": "manual",
    "reason": "Their page builds its text in a way the checker can't read; re-check by hand.",
    "url": "https://karateolympiccentre.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z"
+   "fetchedAt": "2026-12-30T22:09:36.436Z"
   },
   "asahi-judo": {
-   "status": "ok",
+   "status": "changed",
    "missing": [],
-   "hash": "3ee638706f34c903",
+   "hash": "6506189ccbba9c6a",
    "phrases": [
     "10 to 11 yrs",
-    "11+ yrs",
     "12 to 13 yrs",
     "14 to 15 yrs",
     "16 to 17 yrs",
@@ -364,10 +361,12 @@
     "8 to 9 yrs"
    ],
    "added": [],
-   "removed": [],
+   "removed": [
+    "11+ yrs"
+   ],
    "url": "https://www.asahijudoclub.ca/classes",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
-   "flaggedAt": null
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
+   "flaggedAt": "2026-12-30T22:09:36.436Z"
   },
   "waterloo-kung-fu": {
    "status": "ok",
@@ -381,7 +380,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.waterlookungfu.com/programs-classes/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "generation-ma": {
@@ -396,7 +395,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.generationma.com/youth-program",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "hotshot-athletic": {
@@ -411,7 +410,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.hotshotathletic.com/programs",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "return-of-the-dragon": {
@@ -422,7 +421,7 @@
    "added": [],
    "removed": [],
    "url": "https://rotdma.com/classes/kids-kung-fu/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "code-ninjas-waterloo": {
@@ -438,7 +437,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.codeninjas.com/waterloo-on-ca",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "zebra-robotics-kitchener": {
@@ -452,23 +451,38 @@
    "added": [],
    "removed": [],
    "url": "https://zebrarobotics.com/kitchener",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "stemotics": {
-   "status": "ok",
+   "status": "changed",
    "missing": [],
-   "hash": "74a3afd6046adad4",
+   "hash": "7b781252364b191e",
    "phrases": [
     "5 year old",
     "6 year old",
-    "ages 4-12"
+    "aged 4-12",
+    "aged 7-8",
+    "ages 11-12",
+    "ages 13-14",
+    "ages 4-12",
+    "ages 5-6",
+    "ages 7-8",
+    "ages 9-10"
    ],
-   "added": [],
+   "added": [
+    "aged 4-12",
+    "aged 7-8",
+    "ages 11-12",
+    "ages 13-14",
+    "ages 5-6",
+    "ages 7-8",
+    "ages 9-10"
+   ],
    "removed": [],
    "url": "https://stemotics.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
-   "flaggedAt": null
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
+   "flaggedAt": "2026-12-30T22:09:36.436Z"
   },
   "brick-works-academy": {
    "status": "ok",
@@ -478,7 +492,7 @@
    "added": [],
    "removed": [],
    "url": "https://brickworksacademy.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "ultimate-coders-kitchener": {
@@ -504,12 +518,10 @@
     "ages 7 to 14",
     "ages 7-14"
    ],
-   "added": [
-    "aged 5 to 18"
-   ],
+   "added": [],
    "removed": [],
    "url": "https://www.ultimatecoders.com/kitchener-on-ca",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": "2026-12-02T16:12:28.127Z"
   },
   "kre8ive-coderz": {
@@ -533,7 +545,7 @@
    "added": [],
    "removed": [],
    "url": "https://kre8ivecoderz.ca/courses",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "woolwich-swim": {
@@ -552,7 +564,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.woolwich.ca/explore-play/recreation-programs/swimming-lessons/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "wilmot-swim": {
@@ -578,7 +590,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.wilmot.ca/recreation-and-culture/swimming/swimming-lessons/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "yellow-brick-music": {
@@ -595,7 +607,7 @@
    "added": [],
    "removed": [],
    "url": "https://yellowbrickmusic.ca/group-programs",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "cambridge-conservatory": {
@@ -608,14 +620,14 @@
    "added": [],
    "removed": [],
    "url": "https://cambridgeconservatory.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "long-mcquade-stratford": {
    "status": "manual",
    "reason": "Their lesson pages refuse automated checks; re-check by hand.",
    "url": "https://www.long-mcquade.com/lessons/Ontario/Stratford",
-   "fetchedAt": "2026-12-02T16:12:28.127Z"
+   "fetchedAt": "2026-12-30T22:09:36.436Z"
   },
   "infinity-dance": {
    "status": "ok",
@@ -635,7 +647,7 @@
    "added": [],
    "removed": [],
    "url": "https://infinitydance.ca/ages-5-6-yrs/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "in-motion-dance": {
@@ -651,7 +663,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.inmotiondance.ca/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "encore-dance": {
@@ -664,7 +676,7 @@
    "added": [],
    "removed": [],
    "url": "https://encoredancestudio.ca/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "confidance": {
@@ -675,7 +687,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.confidancestudio.ca/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "triple-arts-karate": {
@@ -690,7 +702,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.tripleartskaratecambridge.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "new-hamburg-karate": {
@@ -705,14 +717,14 @@
    "added": [],
    "removed": [],
    "url": "https://newhamburgkarate.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "top-level-tkd": {
    "status": "manual",
    "reason": "Their page builds its text in a way the checker can't read; re-check by hand.",
    "url": "https://topleveltkd.ca/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z"
+   "fetchedAt": "2026-12-30T22:09:36.436Z"
   },
   "kick-masters": {
    "status": "ok",
@@ -722,7 +734,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.kickmasters.ca/classes",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "yulia-artspace": {
@@ -741,7 +753,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.yuliab.ca/art-classes-kitchener",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "button-factory-arts": {
@@ -754,7 +766,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.buttonfactoryarts.ca/kids",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "olena-chorna": {
@@ -768,7 +780,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.olenachornafinearts.ca/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "hespeler-school-of-art": {
@@ -782,19 +794,40 @@
    "added": [],
    "removed": [],
    "url": "https://hespelerschoolofart.ca/childrensPrograms.html",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "kw-skating-club": {
-   "status": "ok",
-   "missing": [],
-   "hash": "e3b0c44298fc1c14",
-   "phrases": [],
-   "added": [],
+   "status": "missing",
+   "missing": [
+    "3 - 4"
+   ],
+   "hash": "53a27e545730ab2c",
+   "phrases": [
+    "ages 15",
+    "ages 16+",
+    "ages 4-5",
+    "ages 4-8",
+    "ages 5-12",
+    "ages 5-15",
+    "ages 5-8",
+    "ages 8",
+    "ages 8-12"
+   ],
+   "added": [
+    "ages 15",
+    "ages 16+",
+    "ages 4-5",
+    "ages 4-8",
+    "ages 5-12",
+    "ages 5-15",
+    "ages 5-8",
+    "ages 8"
+   ],
    "removed": [],
    "url": "https://www.kwsc.org/programs/learn-to-skate/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
-   "flaggedAt": null
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
+   "flaggedAt": "2026-12-30T22:09:36.436Z"
   },
   "cambridge-skating-club": {
    "status": "unreachable",
@@ -809,7 +842,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.cambridgeskatingclub.com/pages/programs/canskate/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": "2026-12-02T16:12:28.127Z",
    "error": "HTTP 403"
   },
@@ -824,7 +857,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.ayrskatingclub.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "wellesley-skating-club": {
@@ -837,7 +870,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.wellesleyskatingclub.ca/programs/canskate-learn-to-skate-ages-5-and-up/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": "2026-12-02T16:12:28.127Z",
    "error": "HTTP 403"
   },
@@ -855,7 +888,7 @@
    "added": [],
    "removed": [],
    "url": "https://stratfordskating.ca/programs/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "kw-sertoma-speed-skating": {
@@ -866,14 +899,14 @@
    "added": [],
    "removed": [],
    "url": "https://kwspeedskating.com/ltss/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "new-hamburg-skating-club": {
    "status": "manual",
    "reason": "No own website found; re-check by hand.",
    "url": "https://www.wilmot.ca/en/things-to-do/Skating.aspx",
-   "fetchedAt": "2026-12-02T16:12:28.127Z"
+   "fetchedAt": "2026-12-30T22:09:36.436Z"
   },
   "woolwich-youth-soccer": {
    "status": "ok",
@@ -885,7 +918,7 @@
    "added": [],
    "removed": [],
    "url": "https://woolwichyouthsoccer.com/house-league/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "stratford-youth-soccer": {
@@ -898,7 +931,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.stratfordyouthsoccer.com/hli",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "waterloo-united": {
@@ -909,7 +942,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.waterloounited.com/recreational/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "ayr-minor-soccer": {
@@ -920,7 +953,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.ayrsoccerclub.ca/about-us.html",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "wellesley-soccer": {
@@ -933,14 +966,14 @@
    "added": [],
    "removed": [],
    "url": "https://sites.google.com/wellesleysoccerleague.org/wellesleywild/about",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "kitchener-sc": {
    "status": "manual",
    "reason": "Their site can't be read automatically; re-check by hand.",
    "url": "https://www.kitchenersc.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z"
+   "fetchedAt": "2026-12-30T22:09:36.436Z"
   },
   "kwhlb": {
    "status": "ok",
@@ -954,14 +987,14 @@
    "added": [],
    "removed": [],
    "url": "https://kwhlb.ca/our-story/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "south-woolwich-baseball": {
    "status": "manual",
    "reason": "Their page builds its text in a way the checker can't read; re-check by hand.",
    "url": "https://www.woolwichbaseball.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z"
+   "fetchedAt": "2026-12-30T22:09:36.436Z"
   },
   "cambridge-minor-baseball": {
    "status": "ok",
@@ -971,7 +1004,7 @@
    "added": [],
    "removed": [],
    "url": "https://cambridgeminorbaseball.ca/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "stratford-minor-baseball": {
@@ -982,7 +1015,7 @@
    "added": [],
    "removed": [],
    "url": "https://stratfordminorbaseball.ca/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "sportball-kw": {
@@ -1000,7 +1033,7 @@
    "added": [],
    "removed": [],
    "url": "https://sportball.com/location/sportball-kitchener-waterloo/t-ball/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "kitchener-minor-hockey": {
@@ -1011,7 +1044,7 @@
    "added": [],
    "removed": [],
    "url": "https://kitchenerminorhockey.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "cambridge-minor-hockey": {
@@ -1026,7 +1059,7 @@
    "added": [],
    "removed": [],
    "url": "https://cambridgeminorhockey.com/Pages/51341/Junior_Hawks_(U7_U8)/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "woolwich-minor-hockey": {
@@ -1037,7 +1070,7 @@
    "added": [],
    "removed": [],
    "url": "https://woolwichminorhockey.ca/Pages/12711/U7_-_U15_Hockey_Canada_Pathways/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "waterloo-minor-hockey": {
@@ -1048,7 +1081,7 @@
    "added": [],
    "removed": [],
    "url": "https://waterloominorhockey.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "ayr-minor-hockey": {
@@ -1059,7 +1092,7 @@
    "added": [],
    "removed": [],
    "url": "https://ayrminorhockey.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "stratford-minor-hockey": {
@@ -1070,7 +1103,7 @@
    "added": [],
    "removed": [],
    "url": "https://stratfordminorhockey.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "cambridge-ringette": {
@@ -1081,7 +1114,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.cambridgeringette.ca/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "jump-basketball-kw": {
@@ -1094,7 +1127,7 @@
    "added": [],
    "removed": [],
    "url": "https://jumpbasketball.ca/locations/kitchener/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "jump-basketball-cambridge": {
@@ -1107,7 +1140,7 @@
    "added": [],
    "removed": [],
    "url": "https://jumpbasketball.ca/locations/cambridge/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "cambridge-tennis-club": {
@@ -1121,7 +1154,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.cambridgetennisclub.ca/junior-programs",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "waterloo-tennis-club": {
@@ -1132,7 +1165,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.waterlootennis.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "kw-racquet-club": {
@@ -1145,7 +1178,7 @@
    "added": [],
    "removed": [],
    "url": "https://kwracquetclub.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "new-hamburg-hockey": {
@@ -1160,7 +1193,7 @@
    "added": [],
    "removed": [],
    "url": "https://newhamburghockey.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "woolwich-wild": {
@@ -1176,7 +1209,7 @@
    "added": [],
    "removed": [],
    "url": "https://woolwichwild.com/Manuals/6902/Sections/6905/About_Woolwich_Wild/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "wilmot-girls-hockey": {
@@ -1187,7 +1220,7 @@
    "added": [],
    "removed": [],
    "url": "https://wilmotgirlshockey.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "waterloo-ravens": {
@@ -1198,7 +1231,7 @@
    "added": [],
    "removed": [],
    "url": "https://waterlooravens.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "waterloo-ringette": {
@@ -1209,7 +1242,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.waterlooringette.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "kitchener-ringette": {
@@ -1220,7 +1253,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.kitchenerringette.com/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   },
   "cambridge-youth-soccer": {
@@ -1231,7 +1264,7 @@
    "added": [],
    "removed": [],
    "url": "https://www.cambridgesoccer.ca/",
-   "fetchedAt": "2026-12-02T16:12:28.127Z",
+   "fetchedAt": "2026-12-30T22:09:36.436Z",
    "flaggedAt": null
   }
  }
